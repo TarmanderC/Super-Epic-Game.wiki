@@ -3,12 +3,14 @@
 * Switch party member (doesn’t waste a turn)
 * Use item
 * Retreat (random battles only)
+
 **Speed System (Boost Meter)**
 * Boost Meter in the top right corner of the screen
 * Starts at 5, ranges from 0 to 10
 * Certain attacks add or subtract from the Boost Meter
 * At 10, you get an extra turn
 * At 0, enemy gets an extra turn
+
 **Knight’s Attacks**
 * Stab (2 damage, hits one enemy)
 * Searing Stab (2 damage, hits one enemy, 50% Burn)
@@ -18,6 +20,7 @@
 * Megaguard (protects but stronger, -2 Boost Meter)
 * Gigaguard (protects full party, -3 Boost Meter)
 * All-Out Attack (7 damage, hits one enemy, takes two turns, -2 Boost Meter)
+
 **Mage’s Attacks**
 * Bolt (1 damage, hits all enemies)
 * Megabolt (2 damage, hits all enemies)
@@ -30,15 +33,18 @@
 * Heal (heals all party members for 25%, -1 Boost Meter)
 * Purify (heals party from status, -1 Boost Meter)
 * Power (increases battle EXP by 50%)
+
 **Wolf’s Attacks**
 * Claw (3 damage, hits one enemy)
 * Deep Claw (2 damage, hits one enemy, 100% Poison)
 * Claw Dive (2 damage, hits one enemy, +1 Boost Meter)
 * Cheer (+1 damage for two turns)
+
 **Orion’s Attacks (x2 against wind)**
 * Gust (1 damage, hits all enemies)
 * Aero Stab (3 damage, hits one enemy)
 * Superstorm (2 damage, hits all enemies, -1 Boost Meter)
+
 **Items (all -1 Boost Meter)**
 * Potion 1 (+10 health)
 * Potion 2 (+25 health)
